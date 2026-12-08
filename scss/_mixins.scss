@@ -1,0 +1,11 @@
+@mixin ate($largura) {
+    @media screen and (max-width: $largura) {
+        @content;
+    }
+}
+
+@mixin flex-centro-entre {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
