@@ -1,0 +1,31 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: v.$fonte-principal;
+}
+
+body {
+    background-color: v.$cor-fundo;
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    max-width: v.$largura-container;
+    width: 100%;
+    margin: 0 auto;
+
+    @include m.ate(v.$bp-tablet) {
+        max-width: 80%;
+    }
+}
+
+section {
+    padding: 56px 0;
+}
