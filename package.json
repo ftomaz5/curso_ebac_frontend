@@ -1,0 +1,15 @@
+{
+  "name": "exercicio-grunt",
+  "version": "1.0.0",
+  "description": "Exercício do módulo 18 - Automatização de tarefas com Grunt",
+  "scripts": {
+    "build": "grunt",
+    "dev": "grunt watch"
+  },
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-less": "^3.0.0",
+    "grunt-contrib-uglify": "^5.2.2",
+    "grunt-contrib-watch": "^1.1.0"
+  }
+}
