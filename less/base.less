@@ -1,0 +1,28 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: @fonte-principal;
+}
+
+body {
+    background-color: @cores[fundo];
+}
+
+li {
+    list-style: none;
+}
+
+.container {
+    max-width: @largura-container;
+    width: 100%;
+    margin: 0 auto;
+
+    @media @{tablet} {
+        max-width: 80%;
+    }
+}
+
+section {
+    padding: 56px 0;
+}
