@@ -1,0 +1,46 @@
+@use 'variables' as v;
+@use 'mixins' as m;
+
+.products {
+    margin-top: 40px;
+    display: grid;
+    grid-template-columns: repeat(3, 32.66%);
+    column-gap: 1%;
+    row-gap: 4%;
+    width: 100%;
+
+    @include m.ate(v.$bp-tablet) {
+        grid-template-columns: repeat(2, 48.5%);
+        column-gap: 3%;
+    }
+
+    @include m.ate(v.$bp-mobile) {
+        display: block;
+    }
+}
+
+.product-item {
+    img {
+        width: 100%;
+        border-radius: v.$raio-imagem;
+    }
+
+    @include m.ate(v.$bp-mobile) {
+        margin-bottom: 32px;
+    }
+}
+
+.product-button {
+    display: block;
+    background-color: v.$cor-botao;
+    color: v.$cor-branca;
+    text-align: center;
+    padding: 8px 0;
+    border-radius: v.$raio-botao;
+    margin-top: 8px;
+    text-decoration: none;
+
+    &:hover {
+        background-color: v.$cor-botao-hover;
+    }
+}
